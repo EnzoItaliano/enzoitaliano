@@ -77,5 +77,5 @@ I am a **Software Engineer** and **Data Science and Productivity Enthusiast**. I
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=enzoitaliano&repo=MissionAccomplished-HyDE&theme_light=light_github&theme_dark=dark_github&title_color=C50337&icon_color=C50337)](https://github.com/EnzoItaliano/MissionAccomplished-HyDE)
 
 <p align="center">
-  <img src="crow.gif" alt="Crows" width="100%" />
+  <img src="crows.gif" alt="Crows" width="100%" />
 </p>
